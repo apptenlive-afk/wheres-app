@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-ldpi-v4/ic_call_answer_low.png",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-ldpi-v4/ic_call_answer_low.png"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-ldpi-v4/ic_call_decline_low.png",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-ldpi-v4/ic_call_decline_low.png"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-ldpi-v4/ic_call_decline.png",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-ldpi-v4/ic_call_decline.png"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-ldpi-v4/ic_other_sign_in.png",
+        "source": "com.plestar.wheresapp.common-credentials-1.2.0-rc01-38:/drawable-ldpi-v4/ic_other_sign_in.png"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-ldpi-v4/ic_password.png",
+        "source": "com.plestar.wheresapp.common-credentials-1.2.0-rc01-38:/drawable-ldpi-v4/ic_password.png"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-ldpi-v4/ic_call_answer.png",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-ldpi-v4/ic_call_answer.png"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-ldpi-v4/ic_call_answer_video.png",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-ldpi-v4/ic_call_answer_video.png"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-ldpi-v4/ic_call_answer_video_low.png",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-ldpi-v4/ic_call_answer_video_low.png"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-ldpi-v4/ic_passkey.png",
+        "source": "com.plestar.wheresapp.common-credentials-1.2.0-rc01-38:/drawable-ldpi-v4/ic_passkey.png"
+    }
+]

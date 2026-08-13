@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!-- We inherit everything from the base values/themes.xml to maintain green branding in dark mode -->
+    <style name="Theme.wheresapp" parent="Base.Theme.wheresapp" />
+</resources>

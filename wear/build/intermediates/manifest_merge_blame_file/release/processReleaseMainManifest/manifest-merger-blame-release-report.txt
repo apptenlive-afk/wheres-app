@@ -1,0 +1,472 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.plestar.wheresapp"
+4    android:versionCode="53"
+5    android:versionName="1.36" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-feature android:name="android.hardware.type.watch" />
+11-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:4:5-64
+11-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:4:19-61
+12
+13    <uses-permission android:name="android.permission.WAKE_LOCK" />
+13-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:6:5-68
+13-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:6:22-65
+14    <uses-permission android:name="android.permission.INTERNET" />
+14-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:7:5-67
+14-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:7:22-64
+15    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+15-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:8:5-79
+15-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:8:22-76
+16    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+16-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:9:5-81
+16-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:9:22-78
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+17-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:10:5-77
+17-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:10:22-74
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+18-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:11:5-86
+18-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:11:22-83
+19    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+19-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:12:5-77
+19-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:12:22-74
+20    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+20-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:13:5-85
+20-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:13:22-82
+21    <uses-permission android:name="android.permission.VIBRATE" />
+21-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:14:5-66
+21-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:14:22-63
+22    <uses-permission android:name="com.google.android.wearable.permission.URI_REDIRECT_TO_REMOTE" />
+22-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:15:5-101
+22-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:15:22-98
+23
+24    <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+25    <!-- <uses-sdk android:minSdkVersion="21"/> -->
+26    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+26-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:22:5-79
+26-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:22:22-76
+27    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+27-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\de78938ff4f2f4a7630d6260aa1e0820\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:5-98
+27-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\de78938ff4f2f4a7630d6260aa1e0820\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:22-95
+28
+29    <permission
+29-->[androidx.core:core:1.13.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\6d8a00e25eec6bcce760c30ea81f6edd\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+30        android:name="com.plestar.wheresapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+30-->[androidx.core:core:1.13.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\6d8a00e25eec6bcce760c30ea81f6edd\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+31        android:protectionLevel="signature" />
+31-->[androidx.core:core:1.13.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\6d8a00e25eec6bcce760c30ea81f6edd\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+32
+33    <uses-permission android:name="com.plestar.wheresapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+33-->[androidx.core:core:1.13.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\6d8a00e25eec6bcce760c30ea81f6edd\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+33-->[androidx.core:core:1.13.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\6d8a00e25eec6bcce760c30ea81f6edd\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+34
+35    <application
+35-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:17:5-67:19
+36        android:name="com.plestar.wheresapp.wear.WearApplication"
+36-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:18:9-40
+37        android:allowBackup="false"
+37-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:19:9-36
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.13.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\6d8a00e25eec6bcce760c30ea81f6edd\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+39        android:extractNativeLibs="false"
+40        android:icon="@mipmap/ic_launcher"
+40-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:20:9-43
+41        android:label="WheresApp"
+41-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:22:9-34
+42        android:roundIcon="@mipmap/ic_launcher_round"
+42-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:21:9-54
+43        android:supportsRtl="true"
+43-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:23:9-35
+44        android:theme="@style/Theme.WheresApp.Wear" >
+44-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:24:9-52
+45        <meta-data
+45-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:26:9-28:36
+46            android:name="com.google.android.wearable.standalone"
+46-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:27:13-66
+47            android:value="true" />
+47-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:28:13-33
+48
+49        <uses-library
+49-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:30:9-32:40
+50            android:name="com.google.android.wearable"
+50-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:31:13-55
+51            android:required="false" />
+51-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:32:13-37
+52
+53        <activity
+53-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:34:9-42:20
+54            android:name="com.plestar.wheresapp.wear.WearHomeActivity"
+54-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:35:13-45
+55            android:exported="true"
+55-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:36:13-36
+56            android:taskAffinity="com.plestar.wheresapp.wear.home" >
+56-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:37:13-67
+57            <intent-filter>
+57-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:38:13-41:29
+58                <action android:name="android.intent.action.MAIN" />
+58-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:39:17-69
+58-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:39:25-66
+59
+60                <category android:name="android.intent.category.LAUNCHER" />
+60-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:40:17-77
+60-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:40:27-74
+61            </intent-filter>
+62        </activity>
+63        <activity
+63-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:44:9-46:76
+64            android:name="com.plestar.wheresapp.wear.WearOnboardingActivity"
+64-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:45:13-51
+65            android:taskAffinity="com.plestar.wheresapp.wear.onboarding" />
+65-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:46:13-73
+66        <activity android:name="com.plestar.wheresapp.wear.WearTutorialActivity" />
+66-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:48:9-58
+66-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:48:19-55
+67        <activity android:name="com.plestar.wheresapp.wear.WearPrivacyActivity" />
+67-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:50:9-57
+67-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:50:19-54
+68        <activity android:name="com.plestar.wheresapp.wear.WearRequestsActivity" />
+68-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:51:9-58
+68-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:51:19-55
+69
+70        <service
+70-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:53:9-56:40
+71            android:name="com.plestar.wheresapp.wear.WearLocationService"
+71-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:54:13-48
+72            android:exported="false"
+72-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:56:13-37
+73            android:foregroundServiceType="location" />
+73-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:55:13-53
+74        <service
+74-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:58:9-65:19
+75            android:name="com.plestar.wheresapp.wear.WearDataListenerService"
+75-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:59:13-52
+76            android:exported="true" >
+76-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:60:13-36
+77            <intent-filter>
+77-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:61:13-64:29
+78                <action android:name="com.google.android.gms.wearable.DATA_CHANGED" />
+78-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:62:17-87
+78-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:62:25-84
+79
+80                <data
+80-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:63:17-94
+81                    android:host="*"
+81-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:63:45-61
+82                    android:pathPrefix="/user_id"
+82-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:63:62-91
+83                    android:scheme="wear" />
+83-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:63:23-44
+84            </intent-filter>
+85        </service>
+86        <service
+86-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:26:9-35:19
+87            android:name="com.google.firebase.components.ComponentDiscoveryService"
+87-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:27:13-84
+88            android:directBootAware="true"
+88-->[com.google.firebase:firebase-common:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\3357e1af3b5958a54d05d6382d1d0043\transformed\firebase-common-22.0.1\AndroidManifest.xml:32:13-43
+89            android:exported="false" >
+89-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:28:13-37
+90            <meta-data
+90-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:29:13-31:85
+91                android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar"
+91-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:30:17-120
+92                android:value="com.google.firebase.components.ComponentRegistrar" />
+92-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:31:17-82
+93            <meta-data
+93-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:32:13-34:85
+94                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+94-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:33:17-109
+95                android:value="com.google.firebase.components.ComponentRegistrar" />
+95-->[com.google.firebase:firebase-database:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\a7e569e00aa80462a8725fb5a8e0e3f8\transformed\firebase-database-22.0.1\AndroidManifest.xml:34:17-82
+96            <meta-data
+96-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:69:13-71:85
+97                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+97-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:70:17-109
+98                android:value="com.google.firebase.components.ComponentRegistrar" />
+98-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:71:17-82
+99            <meta-data
+99-->[com.google.firebase:firebase-appcheck-playintegrity:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\431320082de7429a406c54e0dc62b2a4\transformed\firebase-appcheck-playintegrity-19.0.2\AndroidManifest.xml:25:13-27:85
+100                android:name="com.google.firebase.components:com.google.firebase.appcheck.playintegrity.FirebaseAppCheckPlayIntegrityRegistrar"
+100-->[com.google.firebase:firebase-appcheck-playintegrity:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\431320082de7429a406c54e0dc62b2a4\transformed\firebase-appcheck-playintegrity-19.0.2\AndroidManifest.xml:26:17-144
+101                android:value="com.google.firebase.components.ComponentRegistrar" />
+101-->[com.google.firebase:firebase-appcheck-playintegrity:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\431320082de7429a406c54e0dc62b2a4\transformed\firebase-appcheck-playintegrity-19.0.2\AndroidManifest.xml:27:17-82
+102            <meta-data
+102-->[com.google.firebase:firebase-appcheck-debug:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\1857278d9e010de3297bf978fab395ee\transformed\firebase-appcheck-debug-19.0.2\AndroidManifest.xml:25:13-27:85
+103                android:name="com.google.firebase.components:com.google.firebase.appcheck.debug.FirebaseAppCheckDebugRegistrar"
+103-->[com.google.firebase:firebase-appcheck-debug:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\1857278d9e010de3297bf978fab395ee\transformed\firebase-appcheck-debug-19.0.2\AndroidManifest.xml:26:17-128
+104                android:value="com.google.firebase.components.ComponentRegistrar" />
+104-->[com.google.firebase:firebase-appcheck-debug:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\1857278d9e010de3297bf978fab395ee\transformed\firebase-appcheck-debug-19.0.2\AndroidManifest.xml:27:17-82
+105            <meta-data
+105-->[com.google.firebase:firebase-storage:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\fd2bbd6af0f5a6e272dcac53b61490a2\transformed\firebase-storage-22.0.1\AndroidManifest.xml:30:13-32:85
+106                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+106-->[com.google.firebase:firebase-storage:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\fd2bbd6af0f5a6e272dcac53b61490a2\transformed\firebase-storage-22.0.1\AndroidManifest.xml:31:17-118
+107                android:value="com.google.firebase.components.ComponentRegistrar" />
+107-->[com.google.firebase:firebase-storage:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\fd2bbd6af0f5a6e272dcac53b61490a2\transformed\firebase-storage-22.0.1\AndroidManifest.xml:32:17-82
+108            <meta-data
+108-->[com.google.firebase:firebase-storage:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\fd2bbd6af0f5a6e272dcac53b61490a2\transformed\firebase-storage-22.0.1\AndroidManifest.xml:33:13-35:85
+109                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+109-->[com.google.firebase:firebase-storage:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\fd2bbd6af0f5a6e272dcac53b61490a2\transformed\firebase-storage-22.0.1\AndroidManifest.xml:34:17-107
+110                android:value="com.google.firebase.components.ComponentRegistrar" />
+110-->[com.google.firebase:firebase-storage:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\fd2bbd6af0f5a6e272dcac53b61490a2\transformed\firebase-storage-22.0.1\AndroidManifest.xml:35:17-82
+111            <meta-data
+111-->[com.google.firebase:firebase-appcheck:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\cbf7911b774801dc3671eb08f4737543\transformed\firebase-appcheck-19.0.2\AndroidManifest.xml:25:13-27:85
+112                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+112-->[com.google.firebase:firebase-appcheck:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\cbf7911b774801dc3671eb08f4737543\transformed\firebase-appcheck-19.0.2\AndroidManifest.xml:26:17-120
+113                android:value="com.google.firebase.components.ComponentRegistrar" />
+113-->[com.google.firebase:firebase-appcheck:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\cbf7911b774801dc3671eb08f4737543\transformed\firebase-appcheck-19.0.2\AndroidManifest.xml:27:17-82
+114            <meta-data
+114-->[com.google.firebase:firebase-appcheck:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\cbf7911b774801dc3671eb08f4737543\transformed\firebase-appcheck-19.0.2\AndroidManifest.xml:28:13-30:85
+115                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+115-->[com.google.firebase:firebase-appcheck:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\cbf7911b774801dc3671eb08f4737543\transformed\firebase-appcheck-19.0.2\AndroidManifest.xml:29:17-117
+116                android:value="com.google.firebase.components.ComponentRegistrar" />
+116-->[com.google.firebase:firebase-appcheck:19.0.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\cbf7911b774801dc3671eb08f4737543\transformed\firebase-appcheck-19.0.2\AndroidManifest.xml:30:17-82
+117            <meta-data
+117-->[com.google.firebase:firebase-common:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\3357e1af3b5958a54d05d6382d1d0043\transformed\firebase-common-22.0.1\AndroidManifest.xml:35:13-37:85
+118                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+118-->[com.google.firebase:firebase-common:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\3357e1af3b5958a54d05d6382d1d0043\transformed\firebase-common-22.0.1\AndroidManifest.xml:36:17-109
+119                android:value="com.google.firebase.components.ComponentRegistrar" />
+119-->[com.google.firebase:firebase-common:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\3357e1af3b5958a54d05d6382d1d0043\transformed\firebase-common-22.0.1\AndroidManifest.xml:37:17-82
+120        </service>
+121
+122        <activity
+122-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:29:9-46:20
+123            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+123-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:30:13-80
+124            android:excludeFromRecents="true"
+124-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:31:13-46
+125            android:exported="true"
+125-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:32:13-36
+126            android:launchMode="singleTask"
+126-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:33:13-44
+127            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+127-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:34:13-72
+128            <intent-filter>
+128-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:35:13-45:29
+129                <action android:name="android.intent.action.VIEW" />
+129-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:36:17-69
+129-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:36:25-66
+130
+131                <category android:name="android.intent.category.DEFAULT" />
+131-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:38:17-76
+131-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:38:27-73
+132                <category android:name="android.intent.category.BROWSABLE" />
+132-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:39:17-78
+132-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:39:27-75
+133
+134                <data
+134-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:63:17-94
+135                    android:host="firebase.auth"
+135-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:63:45-61
+136                    android:path="/"
+137                    android:scheme="genericidp" />
+137-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:63:23-44
+138            </intent-filter>
+139        </activity>
+140        <activity
+140-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:47:9-64:20
+141            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+141-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:48:13-79
+142            android:excludeFromRecents="true"
+142-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:49:13-46
+143            android:exported="true"
+143-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:50:13-36
+144            android:launchMode="singleTask"
+144-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:51:13-44
+145            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+145-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:52:13-72
+146            <intent-filter>
+146-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:53:13-63:29
+147                <action android:name="android.intent.action.VIEW" />
+147-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:36:17-69
+147-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:36:25-66
+148
+149                <category android:name="android.intent.category.DEFAULT" />
+149-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:38:17-76
+149-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:38:27-73
+150                <category android:name="android.intent.category.BROWSABLE" />
+150-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:39:17-78
+150-->[com.google.firebase:firebase-auth:24.1.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\c0ae4697d1ae6c61f424a0b364e3b5b2\transformed\firebase-auth-24.1.0\AndroidManifest.xml:39:27-75
+151
+152                <data
+152-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:63:17-94
+153                    android:host="firebase.auth"
+153-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:63:45-61
+154                    android:path="/"
+155                    android:scheme="recaptcha" />
+155-->C:\Users\Plestar\StudioProjects\WheresApp\wear\src\main\AndroidManifest.xml:63:23-44
+156            </intent-filter>
+157        </activity>
+158
+159        <uses-library
+159-->[androidx.wear:wear-phone-interactions:1.1.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\5cfec4fa578a19d68ca770056b7155e7\transformed\wear-phone-interactions-1.1.1\AndroidManifest.xml:23:9-25:40
+160            android:name="wear-sdk"
+160-->[androidx.wear:wear-phone-interactions:1.1.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\5cfec4fa578a19d68ca770056b7155e7\transformed\wear-phone-interactions-1.1.1\AndroidManifest.xml:24:13-36
+161            android:required="false" />
+161-->[androidx.wear:wear-phone-interactions:1.1.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\5cfec4fa578a19d68ca770056b7155e7\transformed\wear-phone-interactions-1.1.1\AndroidManifest.xml:25:13-37
+162
+163        <provider
+163-->[com.google.firebase:firebase-common:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\3357e1af3b5958a54d05d6382d1d0043\transformed\firebase-common-22.0.1\AndroidManifest.xml:23:9-28:39
+164            android:name="com.google.firebase.provider.FirebaseInitProvider"
+164-->[com.google.firebase:firebase-common:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\3357e1af3b5958a54d05d6382d1d0043\transformed\firebase-common-22.0.1\AndroidManifest.xml:24:13-77
+165            android:authorities="com.plestar.wheresapp.firebaseinitprovider"
+165-->[com.google.firebase:firebase-common:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\3357e1af3b5958a54d05d6382d1d0043\transformed\firebase-common-22.0.1\AndroidManifest.xml:25:13-72
+166            android:directBootAware="true"
+166-->[com.google.firebase:firebase-common:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\3357e1af3b5958a54d05d6382d1d0043\transformed\firebase-common-22.0.1\AndroidManifest.xml:26:13-43
+167            android:exported="false"
+167-->[com.google.firebase:firebase-common:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\3357e1af3b5958a54d05d6382d1d0043\transformed\firebase-common-22.0.1\AndroidManifest.xml:27:13-37
+168            android:initOrder="100" />
+168-->[com.google.firebase:firebase-common:22.0.1] C:\Users\Plestar\.gradle\caches\8.12\transforms\3357e1af3b5958a54d05d6382d1d0043\transformed\firebase-common-22.0.1\AndroidManifest.xml:28:13-36
+169
+170        <service
+170-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+171            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+171-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+172            android:enabled="true"
+172-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+173            android:exported="false" >
+173-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+174            <meta-data
+174-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+175                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+175-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+176                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+176-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+177        </service>
+178
+179        <activity
+179-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+180            android:name="androidx.credentials.playservices.HiddenActivity"
+180-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+181            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+181-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+182            android:enabled="true"
+182-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+183            android:exported="false"
+183-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+184            android:fitsSystemWindows="true"
+184-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+185            android:theme="@style/Theme.Hidden" >
+185-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Plestar\.gradle\caches\8.12\transforms\d9f2ef718d8cffd83a118033da340f94\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+186        </activity>
+187        <activity
+187-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ce3d623f42bd0536c80c41d571a87136\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+188            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+188-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ce3d623f42bd0536c80c41d571a87136\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+189            android:excludeFromRecents="true"
+189-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ce3d623f42bd0536c80c41d571a87136\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+190            android:exported="false"
+190-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ce3d623f42bd0536c80c41d571a87136\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+191            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+191-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ce3d623f42bd0536c80c41d571a87136\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+192        <!--
+193            Service handling Google Sign-In user revocation. For apps that do not integrate with
+194            Google Sign-In, this service will never be started.
+195        -->
+196        <service
+196-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ce3d623f42bd0536c80c41d571a87136\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+197            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+197-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ce3d623f42bd0536c80c41d571a87136\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+198            android:exported="true"
+198-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ce3d623f42bd0536c80c41d571a87136\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+199            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+199-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ce3d623f42bd0536c80c41d571a87136\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+200            android:visibleToInstantApps="true" />
+200-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ce3d623f42bd0536c80c41d571a87136\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+201
+202        <activity
+202-->[com.google.android.gms:play-services-base:18.9.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ea1e995fac52e632adc356fc7627c599\transformed\play-services-base-18.9.0\AndroidManifest.xml:20:9-22:45
+203            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+203-->[com.google.android.gms:play-services-base:18.9.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ea1e995fac52e632adc356fc7627c599\transformed\play-services-base-18.9.0\AndroidManifest.xml:20:19-85
+204            android:exported="false"
+204-->[com.google.android.gms:play-services-base:18.9.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ea1e995fac52e632adc356fc7627c599\transformed\play-services-base-18.9.0\AndroidManifest.xml:22:19-43
+205            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+205-->[com.google.android.gms:play-services-base:18.9.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\ea1e995fac52e632adc356fc7627c599\transformed\play-services-base-18.9.0\AndroidManifest.xml:21:19-78
+206
+207        <provider
+207-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\823b8cf92b2d68bf3fa26e6fff1f5954\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+208            android:name="androidx.startup.InitializationProvider"
+208-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\823b8cf92b2d68bf3fa26e6fff1f5954\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+209            android:authorities="com.plestar.wheresapp.androidx-startup"
+209-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\823b8cf92b2d68bf3fa26e6fff1f5954\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+210            android:exported="false" >
+210-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\823b8cf92b2d68bf3fa26e6fff1f5954\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+211            <meta-data
+211-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\823b8cf92b2d68bf3fa26e6fff1f5954\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+212                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+212-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\823b8cf92b2d68bf3fa26e6fff1f5954\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+213                android:value="androidx.startup" />
+213-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\823b8cf92b2d68bf3fa26e6fff1f5954\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+214            <meta-data
+214-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\b47ae60750defe44dccad38faa9d9464\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+215                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+215-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\b47ae60750defe44dccad38faa9d9464\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+216                android:value="androidx.startup" />
+216-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Plestar\.gradle\caches\8.12\transforms\b47ae60750defe44dccad38faa9d9464\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+217            <meta-data
+217-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+218                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+218-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+219                android:value="androidx.startup" />
+219-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+220        </provider>
+221
+222        <meta-data
+222-->[com.google.android.gms:play-services-basement:18.9.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\4b9bcd685ee01cfdc999b001985a4dfe\transformed\play-services-basement-18.9.0\AndroidManifest.xml:21:9-23:69
+223            android:name="com.google.android.gms.version"
+223-->[com.google.android.gms:play-services-basement:18.9.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\4b9bcd685ee01cfdc999b001985a4dfe\transformed\play-services-basement-18.9.0\AndroidManifest.xml:22:13-58
+224            android:value="@integer/google_play_services_version" />
+224-->[com.google.android.gms:play-services-basement:18.9.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\4b9bcd685ee01cfdc999b001985a4dfe\transformed\play-services-basement-18.9.0\AndroidManifest.xml:23:13-66
+225
+226        <receiver
+226-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+227            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+227-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+228            android:directBootAware="false"
+228-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+229            android:enabled="true"
+229-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+230            android:exported="true"
+230-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+231            android:permission="android.permission.DUMP" >
+231-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+232            <intent-filter>
+232-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+233                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+233-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+233-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+234            </intent-filter>
+235            <intent-filter>
+235-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+236                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+236-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+236-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+237            </intent-filter>
+238            <intent-filter>
+238-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+239                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+239-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+239-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+240            </intent-filter>
+241            <intent-filter>
+241-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+242                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+242-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+242-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Plestar\.gradle\caches\8.12\transforms\1c8eef91da337e6551ed607caddb4ad4\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+243            </intent-filter>
+244        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+245        <activity
+245-->[com.google.android.play:core-common:2.0.4] C:\Users\Plestar\.gradle\caches\8.12\transforms\2472a2c3991efbc31ff1e8f4862d966d\transformed\core-common-2.0.4\AndroidManifest.xml:14:9-18:65
+246            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+246-->[com.google.android.play:core-common:2.0.4] C:\Users\Plestar\.gradle\caches\8.12\transforms\2472a2c3991efbc31ff1e8f4862d966d\transformed\core-common-2.0.4\AndroidManifest.xml:15:13-93
+247            android:exported="false"
+247-->[com.google.android.play:core-common:2.0.4] C:\Users\Plestar\.gradle\caches\8.12\transforms\2472a2c3991efbc31ff1e8f4862d966d\transformed\core-common-2.0.4\AndroidManifest.xml:16:13-37
+248            android:stateNotNeeded="true"
+248-->[com.google.android.play:core-common:2.0.4] C:\Users\Plestar\.gradle\caches\8.12\transforms\2472a2c3991efbc31ff1e8f4862d966d\transformed\core-common-2.0.4\AndroidManifest.xml:17:13-42
+249            android:theme="@style/Theme.PlayCore.Transparent" />
+249-->[com.google.android.play:core-common:2.0.4] C:\Users\Plestar\.gradle\caches\8.12\transforms\2472a2c3991efbc31ff1e8f4862d966d\transformed\core-common-2.0.4\AndroidManifest.xml:18:13-62
+250    </application>
+251
+252</manifest>

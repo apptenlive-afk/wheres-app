@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-anydpi-v21/ic_call_answer_video.xml",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-anydpi-v21/ic_call_answer_video.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-anydpi-v21/ic_call_answer_video_low.xml",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-anydpi-v21/ic_call_answer_video_low.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-anydpi-v21/ic_call_decline.xml",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-anydpi-v21/ic_call_decline.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-anydpi-v21/ic_call_answer_low.xml",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-anydpi-v21/ic_call_answer_low.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-anydpi-v21/ic_call_answer.xml",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-anydpi-v21/ic_call_answer.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-anydpi-v21/ic_call_decline_low.xml",
+        "source": "com.plestar.wheresapp.common-core-1.13.0-14:/drawable-anydpi-v21/ic_call_decline_low.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-anydpi-v21/ic_other_sign_in.xml",
+        "source": "com.plestar.wheresapp.common-credentials-1.2.0-rc01-38:/drawable-anydpi-v21/ic_other_sign_in.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-anydpi-v21/ic_password.xml",
+        "source": "com.plestar.wheresapp.common-credentials-1.2.0-rc01-38:/drawable-anydpi-v21/ic_password.xml"
+    }
+]

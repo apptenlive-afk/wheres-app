@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_share"
+        android:icon="@drawable/baseline_share_24"
+        android:title="Share ID"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search_custom"
+        android:title="Search"
+        app:showAsAction="always" />
+
+    <!-- Default Overflow Menu Items -->
+    <item
+        android:id="@+id/action_settings_header"
+        android:title="Settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_divider"
+        android:title="────────────────"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_profile"
+        android:title="Profile"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_connections"
+        android:title="Connections"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_alerts"
+        android:title="Alerts"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_privacy"
+        android:title="Privacy"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_app_permissions"
+        android:title="Permissions"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_membership"
+        android:title="Membership"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_logout"
+        android:title="Logout"
+        app:showAsAction="never" />
+
+</menu>

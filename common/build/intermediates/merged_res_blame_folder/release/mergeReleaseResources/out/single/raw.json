@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/raw/firebase_common_keep.xml",
+        "source": "com.plestar.wheresapp.common-firebase-common-22.0.1-39:/raw/firebase_common_keep.xml"
+    }
+]

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:elevation="0dp"
+        app:liftOnScroll="false">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationIcon="@drawable/ic_back_arrow">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Premium Membership"
+                android:textColor="@color/primary_green"
+                android:fontFamily="@font/poppins_bold"
+                android:textSize="18sp" />
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingBottom="120dp">
+
+            <!-- UNIQUE PREMIUM PASS DESIGN -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:cardBackgroundColor="#F1F8F6"
+                app:cardCornerRadius="32dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/primary_green"
+                app:strokeWidth="1.5dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="32dp">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        app:cardBackgroundColor="@color/white"
+                        app:cardCornerRadius="36dp"
+                        app:cardElevation="4dp"
+                        app:strokeWidth="0dp">
+
+                        <ImageView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/baseline_verified_user_24"
+                            app:tint="@color/primary_green" />
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:text="WheresApp Safety Pass"
+                        android:textColor="#1A1A1A"
+                        android:textSize="22sp" />
+
+                    <TextView
+                        android:id="@+id/tvPremiumPrice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/poppins_medium"
+                        android:text="Premium Membership"
+                        android:textColor="@color/primary_green"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvExpiryDate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:textColor="#AD5473"
+                        android:textSize="13sp"
+                        android:visibility="gone"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Plan Benefits"
+                android:textColor="#2D3436"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tap a feature to learn more"
+                android:fontFamily="@font/poppins"
+                android:textColor="#95A5A6"
+                android:textSize="12sp"
+                android:layout_marginTop="2dp" />
+
+            <!-- COMPARISON LIST -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:cardBackgroundColor="#F8F9FA"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="20dp"
+                    android:paddingVertical="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:paddingBottom="12dp"
+                        android:paddingTop="8dp">
+                        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1.2" android:layout_marginStart="36dp"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Free" android:fontFamily="@font/poppins_semibold" android:textColor="#BDBDBD" android:textSize="12sp"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Premium" android:fontFamily="@font/poppins_semibold" android:textColor="@color/primary_green" android:textSize="12sp"/>
+                    </LinearLayout>
+
+                    <!-- History -->
+                    <include android:id="@+id/featHistory" layout="@layout/item_premium_feature" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                    <!-- Zones -->
+                    <include android:id="@+id/featZones" layout="@layout/item_premium_feature" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                    <!-- Contacts -->
+                    <include android:id="@+id/featFriends" layout="@layout/item_premium_feature" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                    <!-- Alerts -->
+                    <include android:id="@+id/featAlerts" layout="@layout/item_premium_feature" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                    <!-- Ads -->
+                    <include android:id="@+id/featAds" layout="@layout/item_premium_feature" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/poppins"
+                android:gravity="center"
+                android:text="Auto-renews until cancelled in Google Play."
+                android:textColor="#BDBDBD"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnUpgrade"
+        style="@style/GreenButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_gravity="bottom"
+        android:layout_margin="24dp"
+        android:fontFamily="@font/poppins_bold"
+        android:text="Unlock All Features"
+        android:textSize="18sp"
+        app:cornerRadius="32dp" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

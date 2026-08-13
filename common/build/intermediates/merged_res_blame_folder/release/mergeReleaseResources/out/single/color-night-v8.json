@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/color-night-v8/material_timepicker_button_stroke.xml",
+        "source": "com.plestar.wheresapp.common-material-1.13.0-27:/color-night-v8/material_timepicker_button_stroke.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/color-night-v8/material_timepicker_clockface.xml",
+        "source": "com.plestar.wheresapp.common-material-1.13.0-27:/color-night-v8/material_timepicker_clockface.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/color-night-v8/material_timepicker_modebutton_tint.xml",
+        "source": "com.plestar.wheresapp.common-material-1.13.0-27:/color-night-v8/material_timepicker_modebutton_tint.xml"
+    }
+]

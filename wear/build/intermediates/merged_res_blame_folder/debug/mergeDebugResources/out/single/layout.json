@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.plestar.wheresapp.wear-mergeDebugResources-48:/layout/dialog_wear_alert.xml",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/dialog_wear_alert.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-mergeDebugResources-48:/layout/activity_wear_privacy.xml",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/activity_wear_privacy.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-mergeDebugResources-48:/layout/activity_wear_onboarding.xml",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/activity_wear_onboarding.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-mergeDebugResources-48:/layout/activity_wear_tutorial.xml",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/activity_wear_tutorial.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-mergeDebugResources-48:/layout/item_wear_friend_check.xml",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/item_wear_friend_check.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-mergeDebugResources-48:/layout/activity_wear_home.xml",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/activity_wear_home.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-mergeDebugResources-48:/layout/item_wear_tutorial.xml",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/item_wear_tutorial.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-mergeDebugResources-48:/layout/item_wear_request.xml",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/item_wear_request.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-mergeDebugResources-48:/layout/activity_wear_requests.xml",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/activity_wear_requests.xml"
+    }
+]

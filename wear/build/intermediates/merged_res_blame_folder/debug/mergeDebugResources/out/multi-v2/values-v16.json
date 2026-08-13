@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.plestar.wheresapp.wear-mergeDebugResources-47:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Plestar\\.gradle\\caches\\8.12\\transforms\\ab01ffa349808481c25ca4b63166ac83\\transformed\\appcompat-1.7.1\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}

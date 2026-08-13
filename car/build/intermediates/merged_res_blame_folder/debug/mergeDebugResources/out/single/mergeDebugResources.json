@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.plestar.wheresapp.car-debug-49:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.plestar.wheresapp.car-main-51:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.car-debug-49:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.plestar.wheresapp.car-main-51:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.car-debug-49:/drawable_ic_launcher.xml.flat",
+        "source": "com.plestar.wheresapp.car-main-51:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.car-debug-49:/xml_automotive_app_desc.xml.flat",
+        "source": "com.plestar.wheresapp.car-main-51:/xml/automotive_app_desc.xml"
+    }
+]

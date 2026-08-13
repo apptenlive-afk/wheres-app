@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/layout_item_wear_tutorial.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/item_wear_tutorial.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/drawable_ic_launcher.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/layout_activity_wear_privacy.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/activity_wear_privacy.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/layout_activity_wear_tutorial.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/activity_wear_tutorial.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/layout_dialog_wear_alert.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/dialog_wear_alert.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/layout_activity_wear_home.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/activity_wear_home.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/layout_activity_wear_requests.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/activity_wear_requests.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/layout_item_wear_friend_check.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/item_wear_friend_check.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/drawable_bg_button_green.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/drawable/bg_button_green.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/layout_item_wear_request.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/item_wear_request.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/layout_activity_wear_onboarding.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/layout/activity_wear_onboarding.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.wear-debug-49:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.plestar.wheresapp.wear-main-51:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

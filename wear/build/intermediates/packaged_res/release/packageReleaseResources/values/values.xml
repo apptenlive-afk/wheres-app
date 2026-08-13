@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">1004598993261</string>
+    <string name="google_api_key" translatable="false">AIzaSyDKl9rpbn05qZ-VAyJY_036qoSs6wxJUPc</string>
+    <string name="google_app_id" translatable="false">1:1004598993261:android:820fea20f597bb10ccfa64</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDKl9rpbn05qZ-VAyJY_036qoSs6wxJUPc</string>
+    <string name="google_storage_bucket" translatable="false">wheresapp-1c074.firebasestorage.app</string>
+    <string name="project_id" translatable="false">wheresapp-1c074</string>
+    <style name="Theme.WheresApp.Wear" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorBackground">@android:color/black</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="colorPrimary">#1CA960</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#1CA960</item>
+    </style>
+    <style name="WearAlertDialogTheme" parent="Theme.AppCompat.Dialog">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorBackground">@android:color/black</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">@android:color/black</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+</resources>

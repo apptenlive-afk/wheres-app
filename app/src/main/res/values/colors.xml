@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#1CA960</color>
+    <color name="primary_dark">#14854A</color>
+    <color name="bg_light">#F8F9FA</color>
+    <color name="text_main">#1A1A1A</color>
+    <color name="black">#1A1A1A</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <color name="switchOnColor">#1CA960</color>
+    <color name="switchOffColor">#E0E0E0</color>
+    <color name="switchThumbColor">#FF595656</color>
+    <color name="switchTrackColor">#808080</color>
+    <color name="switch_track_off">#D1D1D1</color>
+    <color name="switch_thumb_off">#9E9E9E</color>
+    <color name="logout_red">#E74C3C</color>
+</resources>

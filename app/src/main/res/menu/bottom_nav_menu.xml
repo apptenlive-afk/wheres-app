@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_contacts"
+        android:icon="@drawable/outline_contacts_24"
+        android:title="Real-Time" />
+    <item
+        android:id="@+id/navigation_alerts"
+        android:icon="@drawable/megaphone"
+        android:title="Zones" />
+    <item
+        android:id="@+id/navigation_history"
+        android:icon="@drawable/outline_history_24"
+        android:title="History" />
+    <item
+        android:id="@+id/navigation_notifications"
+        android:icon="@drawable/notification"
+        android:title="Notifications" />
+</menu>

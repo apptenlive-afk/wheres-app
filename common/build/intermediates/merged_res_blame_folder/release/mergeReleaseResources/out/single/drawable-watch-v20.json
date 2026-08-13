@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-watch-v20/common_google_signin_btn_text_dark_normal.xml",
+        "source": "com.plestar.wheresapp.common-play-services-auth-20.7.0-8:/drawable-watch-v20/common_google_signin_btn_text_dark_normal.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-watch-v20/common_google_signin_btn_text_light_normal.xml",
+        "source": "com.plestar.wheresapp.common-play-services-auth-20.7.0-8:/drawable-watch-v20/common_google_signin_btn_text_light_normal.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-watch-v20/common_google_signin_btn_text_disabled.xml",
+        "source": "com.plestar.wheresapp.common-play-services-auth-20.7.0-8:/drawable-watch-v20/common_google_signin_btn_text_disabled.xml"
+    },
+    {
+        "merged": "com.plestar.wheresapp.common-release-44:/drawable-watch-v20/abc_dialog_material_background.xml",
+        "source": "com.plestar.wheresapp.common-appcompat-1.7.1-17:/drawable-watch-v20/abc_dialog_material_background.xml"
+    }
+]

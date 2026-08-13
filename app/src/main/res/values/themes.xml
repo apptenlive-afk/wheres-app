@@ -1,0 +1,262 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.wheresapp" parent="Theme.Material3.Light.NoActionBar">
+        <!-- This handles the Cutout (Notch) correctly without the deprecated flag -->
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorBackground">@android:color/white</item>
+
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#F0F0F0</item>
+        <item name="colorOnPrimaryContainer">#1B5E20</item>
+
+        <item name="colorSecondary">@color/primary_green</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#F0F0F0</item>
+        <item name="colorOnSecondaryContainer">#1B5E20</item>
+
+        <item name="colorTertiary">@color/primary_dark</item>
+        <item name="colorOnTertiary">@color/white</item>
+
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Use this for older UI components like Checkbox/Radio/Switch -->
+        <item name="colorAccent">@color/primary_green</item>
+        <item name="colorControlActivated">@color/primary_green</item>
+        <item name="colorControlNormal">#757575</item>
+        <item name="android:textColorLink">@color/primary_green</item>
+
+        <!-- Surface colors to fix Dialog Tints -->
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+        <item name="colorSurfaceVariant">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <!-- Dialog Styling to ensure Green Buttons -->
+        <item name="materialAlertDialogTheme">@style/CustomMaterialAlertDialog</item>
+        <item name="alertDialogTheme">@style/CustomAlertDialog</item>
+
+        <!-- Global TextInputLayout Style -->
+        <item name="textInputStyle">@style/GreenTextInputLayout</item>
+
+        <!-- Global Badge Styling - Significant Increase -->
+        <item name="badgeRadius">14dp</item>
+        <item name="badgeWidePadding">12dp</item>
+        <item name="badgeTextAppearance">@style/BadgeTextAppearance</item>
+    </style>
+
+    <style name="BadgeTextAppearance" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Theme.wheresapp" parent="Base.Theme.wheresapp" >
+        <item name="bottomNavigationStyle">@style/CustomBottomNavStyle</item>
+        <item name="actionOverflowMenuStyle">@style/CustomOverflowStyle</item>
+        <item name="actionBarPopupTheme">@style/PureWhitePopup</item>
+    </style>
+
+    <style name="PureWhitePopup" parent="Widget.Material3.PopupMenu">
+        <item name="android:colorBackground">@color/white</item>
+        <item name="android:background">@color/white</item>
+        <item name="android:backgroundTint">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorSurfaceVariant">@color/white</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <style name="CustomOverflowStyle" parent="Widget.Material3.PopupMenu.Overflow">
+        <item name="android:popupBackground">@color/white</item>
+        <item name="android:background">@color/white</item>
+        <item name="android:backgroundTint">@color/white</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <style name="CustomBottomNavStyle" parent="Widget.Material3.BottomNavigationView">
+        <!-- We set the indicator color programmatically in HomeActivity to avoid build errors -->
+    </style>
+
+    <style name="GreenButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:backgroundTint">#1CA960</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="RedOutlinedButtonStyle" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeColor">@color/logout_red</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:textColor">@color/logout_red</item>
+        <item name="rippleColor">#20E74C3C</item>
+    </style>
+
+    <style name="AppTheme.Transparent" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:colorPrimary">#1CA960</item>
+        <item name="actionOverflowMenuStyle">@style/WhitePopupStyle</item>
+        <item name="listPopupWindowStyle">@style/WhitePopupStyle</item>
+        <item name="spinnerDropDownItemStyle">@style/WhiteSpinnerItem</item>
+    </style>
+    <style name="SwitchStyle" parent="Widget.AppCompat.CompoundButton.Switch">
+        <item name="android:thumbTint">@color/switch_thumb_selector1</item>
+        <item name="android:trackTint">@color/switchTrackColor</item>
+        <item name="android:background">@drawable/switch_background_selector</item>
+        <item name="android:track">?attr/selectableItemBackgroundBorderless</item>
+    </style>
+    <style name="CircleImage">
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="ToolbarTitleTheme" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">20sp</item> <!-- Set your desired size -->
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-black</item> <!-- Optional: extra bold -->
+    </style>
+    <style name="CustomPopupTheme" parent="Widget.AppCompat.Light.PopupMenu.Overflow">
+        <item name="android:popupBackground">@android:color/white</item>
+        <item name="android:textColor">#212121</item>
+    </style>
+    <style name="WhitePopupStyle" parent="Widget.AppCompat.Light.PopupMenu.Overflow">
+        <!-- This forces the background of the actual list to white -->
+        <item name="android:colorBackground">@android:color/white</item>
+        <!-- This ensures the individual items are white -->
+        <item name="android:itemBackground">@android:color/white</item>
+        <!-- This makes the text dark so you can see it on white -->
+        <item name="android:textColor">#212121</item>
+        <!-- Optional: Add rounded corners -->
+        <item name="android:background">@android:color/white</item>
+    </style>
+    <!-- This style targets the standard list item used by the ArrayAdapter -->
+    <style name="WhiteSpinnerItem" parent="Widget.AppCompat.TextView.SpinnerItem">
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:padding">12dp</item>
+    </style>
+    <style name="SettingsItemStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">?android:attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:drawablePadding">20dp</item>
+        <item name="android:drawableEnd">@drawable/arrowrightsline</item>
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:drawableTint">@color/text_main</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <!-- In res/values/themes.xml or styles.xml -->
+    <style name="CustomMaterialCalendar" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <!-- This sets the color of the header and selected dates -->
+        <item name="colorPrimary">#1CA960</item>
+        <item name="colorOnPrimary">#ffffff</item>
+
+        <!-- This sets the background color of the dialog -->
+        <item name="colorSurface">#ffffff</item>
+        <item name="colorOnSurface">#000000</item>
+    </style>
+
+    <style name="UCropTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">never</item>
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="colorPrimary">#1CA960</item>
+        <item name="colorAccent">#1CA960</item>
+    </style>
+    <style name="GreenTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/text_input_stroke_color</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">#1CA960</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+    </style>
+
+    <style name="GreenExposedDropdownMenu" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxStrokeColor">@color/text_input_stroke_color</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">#1CA960</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="endIconTint">#1CA960</item>
+    </style>
+
+    <style name="GreenDenseExposedDropdownMenu" parent="Widget.Material3.TextInputLayout.OutlinedBox.Dense.ExposedDropdownMenu">
+        <item name="boxStrokeColor">@color/text_input_stroke_color</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">#1CA960</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="endIconTint">#1CA960</item>
+    </style>
+
+    <!-- Custom Dialog Themes -->
+    <style name="CustomMaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:background">@color/white</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/primary_green</item>
+        <item name="colorTertiary">@color/primary_green</item>
+        <item name="colorAccent">@color/primary_green</item>
+        <item name="android:textColorLink">@color/primary_green</item>
+        <item name="buttonBarPositiveButtonStyle">@style/GreenDialogButtonStyle</item>
+        <item name="buttonBarNegativeButtonStyle">@style/GreenDialogButtonStyle</item>
+        <item name="buttonBarNeutralButtonStyle">@style/GreenDialogButtonStyle</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="ThemeOverlay.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:elevation">0dp</item>
+        <item name="colorAccent">#1CA960</item>
+        <item name="android:textColorPrimary">#1A1A1A</item>
+        <item name="colorPrimary">#1CA960</item>
+        <item name="android:textColorLink">#1CA960</item>
+    </style>
+
+    <style name="GreenDialogButtonStyle" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">#1CA960</item>
+        <item name="rippleColor">#201CA960</item>
+    </style>
+    <style name="TabTextAppearance" parent="TextAppearance.Design.Tab">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+</resources>

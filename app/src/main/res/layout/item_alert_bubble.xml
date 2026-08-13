@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingHorizontal="16dp">
+
+    <!-- 1. Time (Left Side) - Exactly 78dp like History -->
+    <TextView
+        android:id="@+id/tvAlertTime"
+        android:layout_width="78dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:gravity="end"
+        android:paddingEnd="12dp"
+        android:text="10:00 AM"
+        android:textColor="#212121"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins_semibold" />
+
+    <!-- 2. Timeline Indicator (Middle) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- The Dot -->
+        <View
+            android:id="@+id/dot"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/badge_circle"
+            android:backgroundTint="#075E54" />
+
+        <!-- The Vertical Line -->
+        <View
+            android:id="@+id/line"
+            android:layout_width="2.5dp"
+            android:layout_height="match_parent"
+            android:minHeight="40dp"
+            android:background="#E0E0E0" />
+    </LinearLayout>
+
+    <!-- 3. Content (Right Side) -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_weight="1"
+        android:paddingBottom="28dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvAlertMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="#212121"
+            android:textSize="15sp"
+            android:text="Reached Home" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/badge_circle"
+            android:backgroundTint="#F0F0F0"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            android:text="Location Alert"
+            android:textColor="#546E7A"
+            android:textSize="11sp"
+            android:fontFamily="@font/poppins_medium"
+            android:visibility="visible" />
+
+    </LinearLayout>
+</LinearLayout>

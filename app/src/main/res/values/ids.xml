@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="map_container" type="id" />
+    <item name="action_profile" type="id" />
+    <item name="action_connections" type="id" />
+    <item name="action_requests" type="id" />
+    <item name="action_alerts" type="id" />
+    <item name="action_privacy" type="id" />
+    <item name="action_settings_header" type="id" />
+    <item name="action_divider" type="id" />
+</resources>

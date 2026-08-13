@@ -1,0 +1,37 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.plestar.wheresapp.HomeActivity">
+
+    <item
+        android:id="@+id/action_settings"
+        android:orderInCategory="100"
+        android:title="@string/action_settings"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_divider"
+        android:title="─────────────"
+        android:orderInCategory="100"
+        android:enabled="false"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_profile"
+        android:orderInCategory="100"
+        android:title="Profile"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_contact_options"
+        android:orderInCategory="100"
+        android:title="Contacts "
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/action_set_alert"
+        android:orderInCategory="100"
+        android:title="Alert"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_privacy"
+        android:orderInCategory="100"
+        android:title="Privacy"
+        app:showAsAction="never" />
+</menu>
